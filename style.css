@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(145, 205, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    column-gap: 50px;
+    margin: 0;
+}
+.container-div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px;
+  width: 400px;
+  flex-direction: column;
+}
+.container {
+  border: 2px solid black;
+  border-radius: 20px;
+  padding: 20px;
+  width: 150px;
+  background-color: rgb(252, 158, 226);
+  text-align: center;
+  font-size: 24px;
+}
+.shuffle {
+    background-color: rgb(252, 158, 226);
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    font-size: 24px;
+    transition: all 0.3s ease;
+}
+.shuffle:hover {
+    background-color: rgb(193, 115, 195);
+    transform: scale(1.05);
+}
+@media screen and (max-width: 360px) {
+    .container {
+        flex: 1 1 calc(40% - 10px);
+    }
+}
